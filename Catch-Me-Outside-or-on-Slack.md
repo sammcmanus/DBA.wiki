@@ -1,1 +1,0 @@
-Join my Slack channel @ dba-land.slack.com

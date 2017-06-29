@@ -1,1 +1,1 @@
-Join my Slack channel @ dba-land.slack.com
+Join my Slack channel @ https://dba-land.slack.com/signup
